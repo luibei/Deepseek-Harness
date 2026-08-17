@@ -1,16 +1,16 @@
 filters:
   and:
-    - 'file.ext == "md"'
-    - 'file.inFolder("90-模板") == false'
-    - 'file.inFolder("99-系统与附件") == false'
+    - file.ext == "md"
+    - file.inFolder("90-模板") == false
+    - file.inFolder("99-系统与附件") == false
     - or:
-        - 'review_status == "pending"'
-        - 'status == "idea"'
-        - 'status == "planned"'
-        - 'status == "open"'
-        - 'status == "proposed"'
-        - 'status == "in_progress"'
-        - 'status == "blocked"'
+        - review_status == "pending"
+        - status == "idea"
+        - status == "planned"
+        - status == "open"
+        - status == "proposed"
+        - status == "in_progress"
+        - status == "blocked"
 properties:
   file.name:
     displayName: 记录

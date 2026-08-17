@@ -1,9 +1,9 @@
 filters:
   and:
-    - 'file.ext == "md"'
+    - file.ext == "md"
     - or:
-        - 'risk == "high"'
-        - 'risk == "critical"'
+        - risk == "high"
+        - risk == "critical"
 properties:
   file.name:
     displayName: 风险项
