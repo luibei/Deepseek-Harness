@@ -5,7 +5,7 @@ status: blocked
 area: runtime
 source_kind: local
 source_url: ""
-observed_at: 2026-08-16
+observed_at: 2026-08-17
 source_sha: ""
 source_version: ""
 runtime_package: "@deepseek-ai/deepseek-harness"
@@ -15,14 +15,14 @@ profile: preflight
 risk: high
 review_status: accepted
 created: 2026-08-16
-updated: 2026-08-16
+updated: 2026-08-17
 ---
 
 # WSL2 部署前检查
 
 ## 结论
 
-硬件虚拟化与 `VirtualMachinePlatform` 已就绪，但 WSL 功能和 Ubuntu 尚未安装；下一步会修改 Windows Optional Feature，必须先保存状态并取得确认。
+硬件虚拟化与 `VirtualMachinePlatform` 已就绪，WSL 功能已启用；Ubuntu 安装被重启前置条件阻塞。
 
 ## 已验证事实
 
