@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "hashAlgorithm": "sha256",
+  "generatedAt": "2026-08-16",
+  "minObsidianAppVersion": "1.13.7",
+  "plugins": [
+    {
+      "id": "obsidian-minimal-settings",
+      "repo": "kepano/obsidian-minimal-settings",
+      "tag": "9.0.0",
+      "version": "9.0.0",
+      "minAppVersion": "1.13.0",
+      "installOrder": 1,
+      "releaseUrl": "https://github.com/kepano/obsidian-minimal-settings/releases/tag/9.0.0",
+      "assets": [
+        {"name": "main.js", "url": "https://github.com/kepano/obsidian-minimal-settings/releases/download/9.0.0/main.js", "size": 26403, "sha256": "f754e0ce6523e433bff8e7995a848f7d7fac205399f9ab3b1258430261fd90c4"},
+        {"name": "manifest.json", "url": "https://github.com/kepano/obsidian-minimal-settings/releases/download/9.0.0/manifest.json", "size": 347, "sha256": "2038f9c1f5ca026ebc1f3e156bad97c671d2c401a20718384508ef72071e8c5f"},
+        {"name": "styles.css", "url": "https://github.com/kepano/obsidian-minimal-settings/releases/download/9.0.0/styles.css", "size": 89, "sha256": "50084760da927a5bf5ac1b9d3b960dc52e1d0a3bf690e54df8f4d76f8212628c"}
+      ]
+    },
+    {
+      "id": "obsidian-style-settings",
+      "repo": "community-archive/obsidian-style-settings",
+      "tag": "1.0.9",
+      "version": "1.0.9",
+      "minAppVersion": "0.11.5",
+      "installOrder": 2,
+      "releaseUrl": "https://github.com/community-archive/obsidian-style-settings/releases/tag/1.0.9",
+      "assets": [
+        {"name": "main.js", "url": "https://github.com/community-archive/obsidian-style-settings/releases/download/1.0.9/main.js", "size": 154561, "sha256": "1828abaacdab4c5578b705a625c585b30512f8efad4c7cfc5a18e70cc3557468"},
+        {"name": "manifest.json", "url": "https://github.com/community-archive/obsidian-style-settings/releases/download/1.0.9/manifest.json", "size": 321, "sha256": "9cffdc20cf2aa1354820e0050b694b0f9b576446e3d5d44a36ae8b0187e5bfb8"},
+        {"name": "styles.css", "url": "https://github.com/community-archive/obsidian-style-settings/releases/download/1.0.9/styles.css", "size": 13906, "sha256": "ee7937d2be50653a89ccb30ae5f0572b23507d5b7f1328d005271a363075bfd8"}
+      ]
+    },
+    {
+      "id": "templater-obsidian",
+      "repo": "SilentVoid13/Templater",
+      "tag": "2.25.0",
+      "version": "2.25.0",
+      "minAppVersion": "1.13.0",
+      "installOrder": 3,
+      "releaseUrl": "https://github.com/SilentVoid13/Templater/releases/tag/2.25.0",
+      "assets": [
+        {"name": "main.js", "url": "https://github.com/SilentVoid13/Templater/releases/download/2.25.0/main.js", "size": 453404, "sha256": "6a29790e8ad3bb3de5bcc7381588f20093b2dbecc1ff27d8a5d7ed3fcebbdf4e"},
+        {"name": "manifest.json", "url": "https://github.com/SilentVoid13/Templater/releases/download/2.25.0/manifest.json", "size": 756, "sha256": "75985188fac8b518eebb791370a24dae1a2476cce3912de4709778dbde0171e4"},
+        {"name": "styles.css", "url": "https://github.com/SilentVoid13/Templater/releases/download/2.25.0/styles.css", "size": 4089, "sha256": "eb94063be602679f397e3e35fcb7f6a4b027da82e17c213bb44a267c6b45d8de"}
+      ]
+    },
+    {
+      "id": "quickadd",
+      "repo": "chhoumann/quickadd",
+      "tag": "2.22.0",
+      "version": "2.22.0",
+      "minAppVersion": "1.13.0",
+      "installOrder": 4,
+      "releaseUrl": "https://github.com/chhoumann/quickadd/releases/tag/2.22.0",
+      "assets": [
+        {"name": "main.js", "url": "https://github.com/chhoumann/quickadd/releases/download/2.22.0/main.js", "size": 1313830, "sha256": "365a5c20c8336f81743bc180bdd2a617cdaea3b96dab2f20be5f77f91269e125"},
+        {"name": "manifest.json", "url": "https://github.com/chhoumann/quickadd/releases/download/2.22.0/manifest.json", "size": 372, "sha256": "c0e603f4cdc211be477484a669e0546c6e4821abe6974859466ee11f99fa5b45"},
+        {"name": "styles.css", "url": "https://github.com/chhoumann/quickadd/releases/download/2.22.0/styles.css", "size": 33270, "sha256": "729d8362fc6c518633c12caae1c7bb5051a9ebe9aaf62cfe39fb895002fe04b7"}
+      ]
+    },
+    {
+      "id": "homepage",
+      "repo": "mirnovov/obsidian-homepage",
+      "tag": "4.4.4",
+      "version": "4.4.4",
+      "minAppVersion": "1.12.2",
+      "installOrder": 5,
+      "releaseUrl": "https://github.com/mirnovov/obsidian-homepage/releases/tag/4.4.4",
+      "assets": [
+        {"name": "main.js", "url": "https://github.com/mirnovov/obsidian-homepage/releases/download/4.4.4/main.js", "size": 58911, "sha256": "d67b02111465c917b1bcda3c2bdfee185e429db7d0746bf66f137ed4d948b4ea"},
+        {"name": "manifest.json", "url": "https://github.com/mirnovov/obsidian-homepage/releases/download/4.4.4/manifest.json", "size": 344, "sha256": "bc4b76886eb9fc23a5313b57f20c38f5c45295b7a2cdcc231569bb26f2e73452"},
+        {"name": "styles.css", "url": "https://github.com/mirnovov/obsidian-homepage/releases/download/4.4.4/styles.css", "size": 4273, "sha256": "96e102d93f2463bea8d4a5fa4e4537965eebb11fcd61ece96eda1d2301c64f38"}
+      ]
+    },
+    {
+      "id": "obsidian-git",
+      "repo": "Vinzent03/obsidian-git",
+      "tag": "2.39.0",
+      "version": "2.39.0",
+      "minAppVersion": null,
+      "compatibilityException": "Release manifest omits minAppVersion; Windows smoke test is mandatory.",
+      "installOrder": 6,
+      "releaseUrl": "https://github.com/Vinzent03/obsidian-git/releases/tag/2.39.0",
+      "assets": [
+        {"name": "main.js", "url": "https://github.com/Vinzent03/obsidian-git/releases/download/2.39.0/main.js", "size": 727717, "sha256": "d5a74036cf17c1a02957c1f33f59e47cf3af83525641c4374ca1fa09d95f3eb4"},
+        {"name": "manifest.json", "url": "https://github.com/Vinzent03/obsidian-git/releases/download/2.39.0/manifest.json", "size": 325, "sha256": "270410edd6e64f51d974343c6e29ec8399502f6e057ae5d6264d259b104f625c"},
+        {"name": "styles.css", "url": "https://github.com/Vinzent03/obsidian-git/releases/download/2.39.0/styles.css", "size": 18303, "sha256": "f5ab93f4d5b4dd1bd1e577864c5c79087f7adfd448ac346e0489e5847ce6922d"}
+      ]
+    }
+  ],
+  "blocked": [
+    {
+      "id": "realclaudian",
+      "version": "2.1.3",
+      "mainJsSha256": "103c711195143754b93a484460b52bab163e547d89f827cd3674d1c80ef7553f",
+      "reason": "Disabled pending source, permission, configuration and hash audit."
+    }
+  ]
+}

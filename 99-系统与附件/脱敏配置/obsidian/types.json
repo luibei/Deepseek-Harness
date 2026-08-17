@@ -1,0 +1,28 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "tags": "tags",
+    "cssclasses": "multitext",
+    "id": "text",
+    "type": "text",
+    "status": "text",
+    "area": "text",
+    "source_kind": "text",
+    "source_url": "text",
+    "observed_at": "date",
+    "source_sha": "text",
+    "source_version": "text",
+    "runtime_package": "text",
+    "runtime_version": "text",
+    "platform": "text",
+    "profile": "text",
+    "risk": "text",
+    "review_status": "text",
+    "reviewed_by": "text",
+    "reviewed_at": "date",
+    "created": "date",
+    "updated": "date",
+    "supersedes": "text",
+    "superseded_by": "text"
+  }
+}

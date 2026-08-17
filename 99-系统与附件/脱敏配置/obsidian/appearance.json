@@ -1,0 +1,8 @@
+{
+  "baseFontSize": 15,
+  "accentColor": "#2f7f72",
+  "cssTheme": "Minimal",
+  "enabledCssSnippets": [
+    "dsh-engineering"
+  ]
+}

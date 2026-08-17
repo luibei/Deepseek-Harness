@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "hashAlgorithm": "sha256",
+  "generatedAt": "2026-08-16",
+  "dependencies": [
+    {
+      "id": "js-yaml",
+      "version": "4.1.1",
+      "license": "MIT",
+      "source": "https://github.com/nodeca/js-yaml/tree/4.1.1",
+      "assets": [
+        {
+          "name": "js-yaml.min.js",
+          "path": "99-系统与附件/scripts/vendor/js-yaml/4.1.1/js-yaml.min.js",
+          "url": "https://raw.githubusercontent.com/nodeca/js-yaml/4.1.1/dist/js-yaml.min.js",
+          "size": 39513,
+          "sha256": "0de3dec92d20eab9e0b46a5d928cd45ec025d73e348ddf458dbfb01da00cb473"
+        },
+        {
+          "name": "LICENSE",
+          "path": "99-系统与附件/scripts/vendor/js-yaml/4.1.1/LICENSE",
+          "url": "https://raw.githubusercontent.com/nodeca/js-yaml/4.1.1/LICENSE",
+          "size": 1084,
+          "sha256": "a07bc24468b9654ce76a547d47a2db282d07733b715db4c73a98bd63961f9550"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "hashAlgorithm": "sha256",
+  "generatedAt": "2026-08-16",
+  "targetAppVersion": "1.13.7",
+  "snapshotRoot": "99-系统与附件/脱敏配置/obsidian",
+  "files": [
+    {
+      "source": "core-plugins.json",
+      "target": ".obsidian/core-plugins.json",
+      "size": 697,
+      "sha256": "7399126528870bade1fbcc978c22a3f2f48873009572cd91dcd6152941e84f3d"
+    },
+    {
+      "source": "app.json",
+      "target": ".obsidian/app.json",
+      "size": 87,
+      "sha256": "7b7bfb1358330ae5aadb57fd9a29d440d6d6b56459aaa1fb839e8a73d1806118"
+    },
+    {
+      "source": "templates.json",
+      "target": ".obsidian/templates.json",
+      "size": 83,
+      "sha256": "e700902b87fe88f99449f6314548e10f42daf1e7e53ec150cd15c86830418788"
+    },
+    {
+      "source": "daily-notes.json",
+      "target": ".obsidian/daily-notes.json",
+      "size": 107,
+      "sha256": "3e3f10098a847ffd0662d175e0a2d554314fd524dc3de43db202609739cdcee5"
+    },
+    {
+      "source": "types.json",
+      "target": ".obsidian/types.json",
+      "size": 626,
+      "sha256": "6e0236920c84af54acf558ce070942db71f67e2b6cdb0caae836c38c2e3eb3c0"
+    },
+    {
+      "source": "plugins/quickadd/data.json",
+      "target": ".obsidian/plugins/quickadd/data.json",
+      "size": 3786,
+      "sha256": "39f4b71c2dafdd06c918aef4d10f4ef0e052693b3fca7a839d7446f230193e40"
+    },
+    {
+      "source": "plugins/templater-obsidian/data.json",
+      "target": ".obsidian/plugins/templater-obsidian/data.json",
+      "size": 523,
+      "sha256": "b7aa8b9ee7531e2e1b7beb43fc56e7b68f1f5a008f7beb50f05035c5e5f568fe"
+    },
+    {
+      "source": "plugins/homepage/data.json",
+      "target": ".obsidian/plugins/homepage/data.json",
+      "size": 549,
+      "sha256": "303b7f6a2c1d533608d736dfb7b59b1d2e57c161f40ca94902ccc7b5ce703e52"
+    },
+    {
+      "source": "plugins/obsidian-minimal-settings/data.json",
+      "target": ".obsidian/plugins/obsidian-minimal-settings/data.json",
+      "size": 839,
+      "sha256": "5f5859a28b5df95fd0d74f57ff0cc484a4e09b5b62f70502a8abccf5bc669666"
+    },
+    {
+      "source": "snippets/dsh-engineering.css",
+      "target": ".obsidian/snippets/dsh-engineering.css",
+      "size": 2203,
+      "sha256": "dce76c1bf3ef8f6144f8d14e33ad6c576c62b7d63a6ec0532c067c1028480b5d"
+    },
+    {
+      "source": "appearance.json",
+      "target": ".obsidian/appearance.json",
+      "size": 131,
+      "sha256": "a44919e492a2a6f9d8a66642a240738b8eafbad456135e585731dd545cd91b54"
+    },
+    {
+      "source": "workspaces.json",
+      "target": ".obsidian/workspaces.json",
+      "size": 5285,
+      "sha256": "45a79511d51bd98d37dadb9ff2ce13af507f422a4cea6a303b92085216a0198a"
+    },
+    {
+      "source": "community-plugins.json",
+      "target": ".obsidian/community-plugins.json",
+      "size": 115,
+      "sha256": "1dc5eb7707f4eea621e874fbeeef0e38d1675bbc4603235ec0dbff37ab8e21e0"
+    }
+  ]
+}

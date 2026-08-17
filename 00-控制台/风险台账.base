@@ -1,0 +1,28 @@
+filters:
+  and:
+    - 'file.ext == "md"'
+    - or:
+        - 'risk == "high"'
+        - 'risk == "critical"'
+properties:
+  file.name:
+    displayName: 风险项
+  status:
+    displayName: 状态
+  area:
+    displayName: 领域
+  risk:
+    displayName: 等级
+  review_status:
+    displayName: 评审
+  updated:
+    displayName: 更新
+views:
+  - type: table
+    name: 高风险
+    order:
+      - file.name
+      - risk
+      - status
+      - review_status
+      - updated

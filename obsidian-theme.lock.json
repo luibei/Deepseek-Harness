@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "hashAlgorithm": "sha256",
+  "generatedAt": "2026-08-16",
+  "minObsidianAppVersion": "1.13.7",
+  "themes": [
+    {
+      "id": "Minimal",
+      "repo": "kepano/obsidian-minimal",
+      "tag": "9.0.2",
+      "version": "9.0.2",
+      "minAppVersion": "1.13.0",
+      "releaseUrl": "https://github.com/kepano/obsidian-minimal/releases/tag/9.0.2",
+      "assets": [
+        {
+          "name": "manifest.json",
+          "url": "https://github.com/kepano/obsidian-minimal/releases/download/9.0.2/manifest.json",
+          "size": 200,
+          "sha256": "22ca939102aa2eae4ad57b4d77933572bc055d4fee096b9bc00fd8e890680536"
+        },
+        {
+          "name": "theme.css",
+          "url": "https://github.com/kepano/obsidian-minimal/releases/download/9.0.2/theme.css",
+          "size": 264778,
+          "sha256": "8974d84fa5c6e6c82879eab5b0411bd57c7c868ea8beeab69d28b994657f7a5f"
+        }
+      ]
+    }
+  ]
+}

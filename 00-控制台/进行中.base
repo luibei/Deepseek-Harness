@@ -1,0 +1,36 @@
+filters:
+  and:
+    - 'file.ext == "md"'
+    - 'file.inFolder("90-模板") == false'
+    - 'file.inFolder("99-系统与附件") == false'
+    - or:
+        - 'review_status == "pending"'
+        - 'status == "idea"'
+        - 'status == "planned"'
+        - 'status == "open"'
+        - 'status == "proposed"'
+        - 'status == "in_progress"'
+        - 'status == "blocked"'
+properties:
+  file.name:
+    displayName: 记录
+  status:
+    displayName: 状态
+  area:
+    displayName: 领域
+  risk:
+    displayName: 风险
+  review_status:
+    displayName: 评审
+  updated:
+    displayName: 更新
+views:
+  - type: table
+    name: 进行中
+    order:
+      - file.name
+      - status
+      - area
+      - risk
+      - review_status
+      - updated

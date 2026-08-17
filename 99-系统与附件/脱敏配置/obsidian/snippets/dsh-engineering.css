@@ -1,0 +1,106 @@
+/* DeepSeek Harness: compact engineering workspace */
+:root {
+  --dsh-accent: #2f7f72;
+  --dsh-accent-soft: rgba(47, 127, 114, 0.14);
+  --dsh-warning: #b78018;
+  --dsh-danger: #b44949;
+  --dsh-border: color-mix(in srgb, var(--background-modifier-border) 82%, var(--dsh-accent));
+}
+
+body {
+  --radius-s: 4px;
+  --radius-m: 6px;
+  --radius-l: 6px;
+  --interactive-accent: var(--dsh-accent);
+  --link-color: var(--dsh-accent);
+  --link-color-hover: color-mix(in srgb, var(--dsh-accent) 78%, white);
+}
+
+.workspace-tab-header,
+.workspace-ribbon,
+.status-bar {
+  border-color: var(--dsh-border);
+}
+
+.dsh-dashboard .markdown-preview-sizer,
+.dsh-dashboard .cm-sizer {
+  max-width: 1120px;
+}
+
+.dsh-dashboard {
+  --metadata-display-reading: none;
+  --metadata-display-editing: none;
+}
+
+.dsh-dashboard .metadata-container,
+.dsh-dashboard .inline-title {
+  display: none !important;
+}
+
+.dsh-dashboard h1 {
+  margin-bottom: 0.35rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--dsh-accent);
+}
+
+.dsh-dashboard h2 {
+  margin-top: 1.8rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--dsh-border);
+}
+
+.dsh-dashboard .callout[data-callout="summary"] {
+  --callout-color: 47, 127, 114;
+  border: 1px solid var(--dsh-border);
+  border-radius: 6px;
+  background: var(--dsh-accent-soft);
+}
+
+.markdown-rendered table,
+.markdown-source-view.mod-cm6 .cm-table-widget table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.markdown-rendered th {
+  background: var(--background-secondary);
+  font-weight: 650;
+}
+
+.markdown-rendered th,
+.markdown-rendered td {
+  border-color: var(--dsh-border);
+}
+
+.metadata-property[data-property-key="risk"] .metadata-property-value {
+  font-weight: 650;
+}
+
+.tag[href="#status/blocked"],
+.tag[href="#risk/critical"] {
+  color: var(--dsh-danger);
+}
+
+.tag[href="#risk/high"],
+.tag[href="#status/pending"] {
+  color: var(--dsh-warning);
+}
+
+.bases-view {
+  border: 1px solid var(--dsh-border);
+  border-radius: 6px;
+}
+
+@media (max-width: 800px) {
+  .dsh-dashboard .markdown-preview-sizer,
+  .dsh-dashboard .cm-sizer {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .dsh-dashboard table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}

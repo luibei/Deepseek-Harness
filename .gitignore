@@ -1,0 +1,26 @@
+.claudian/
+.obsidian/plugins/
+.obsidian/themes/
+.obsidian/workspace*.json
+.trash/
+.env*
+*.log
+*.tmp-*
+*.bak-*
+*.bootstrap-backup-*
+**/.credentials.yaml
+**/sessions/
+99-系统与附件/automation/*.lock
+
+# Local restore/test output
+99-系统与附件/restore-test/
+99-系统与附件/download-cache/
+99-系统与附件/审计/quickadd-smoke/
+
+# Generated local verification state
+99-系统与附件/automation/verify-vault-current.json
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
